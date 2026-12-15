@@ -1,0 +1,90 @@
+{
+  "ontologyRid": "ri.ontology.main.ontology.cloud-itonami-app-itonami-cloud-itonami-isic-012-v1",
+  "ontologyApiName": "cloudItonamiAppItonamiCloudItonamiIsic0124",
+  "ontologySha256": "924714a1b9e1bd6be5cd194e97eebff0088f57e6378ea55b87d6fb22b36761b3",
+  "ontologyMetadataSha256": "85596a6bbb0ae31da760edca14fe9858cba985f5b6da731b64e6c6c40dccdd89",
+  "sdkTreeSha256": "fea8495a2195bffe635439a5a112d510561d7ab9603d4dae867f4b90acdc265d",
+  "fileCount": 20,
+  "files": [
+    {
+      "path": "sdk/OntologyMetadata.ts",
+      "sha256": "b1a0e49d46d58bf7be0c743492bb577e0d73582d378665ed83e63a7827fe3092"
+    },
+    {
+      "path": "sdk/index.ts",
+      "sha256": "6bb5700e402f058d7047defd7f599350d7f8f39085c2f2c005d8d0d385f4a2a9"
+    },
+    {
+      "path": "sdk/ontology/actions.ts",
+      "sha256": "d2a8d52c588952d3cc27c2849fe0c5e2a2f4c5139880c4c333893a8067434fb6"
+    },
+    {
+      "path": "sdk/ontology/actions/logOrchardRecord.ts",
+      "sha256": "486b93271b2829d671af07a69ae98f3f4101a23758bdf65ffa546cef7961c6b5"
+    },
+    {
+      "path": "sdk/ontology/actions/markProcurementReceived.ts",
+      "sha256": "1cae019bf12df04fa4de2af2d3d53dc28fcce196d5796f168b228e74a17f82f2"
+    },
+    {
+      "path": "sdk/ontology/actions/openPhaseGate.ts",
+      "sha256": "cec6eca3cd58971a5a6ef75bba00f5223b8668ac484fac07af60cad6c73e7d3d"
+    },
+    {
+      "path": "sdk/ontology/actions/registerOrchardBlock.ts",
+      "sha256": "db3e9d69c1811737cc4db81d42ed18e46e87f10de059bfd339905a4ddd3acd9c"
+    },
+    {
+      "path": "sdk/ontology/actions/scheduleFieldOperation.ts",
+      "sha256": "d8ed41a22a66d44676442515d8b74fee2596bcc9d9027641d5d4309e065275cb"
+    },
+    {
+      "path": "sdk/ontology/actions/submitGovernorDecision.ts",
+      "sha256": "7c30ddba411d2cb8f91f15ffcdd92f0fcbf72e654c9fe31ecbac3268dd063974"
+    },
+    {
+      "path": "sdk/ontology/agents.ts",
+      "sha256": "8e609bb71c20b858c77f0e9f90bb1319db8477b13f9f965f1a1e18524bf50881"
+    },
+    {
+      "path": "sdk/ontology/interfaces.ts",
+      "sha256": "880015bae18831f601d8d4b2bac91a534e2cc2b1b79c6e75658dbf90cf86e3b5"
+    },
+    {
+      "path": "sdk/ontology/interfaces/DomainGovernedArtifact.ts",
+      "sha256": "8acede504cfa67436ff169daf750aaabaecc2ec24d44795af051364bc3489f3b"
+    },
+    {
+      "path": "sdk/ontology/objects.ts",
+      "sha256": "34fd760543507d8786b4b82c88b60df9c8845bcd3dc9bfeb0c13f35a6a560fd4"
+    },
+    {
+      "path": "sdk/ontology/objects/FieldOperation.ts",
+      "sha256": "21cbfc0fca427c1f72c4006db749a341e479c644916b42489608c801a67d54c6"
+    },
+    {
+      "path": "sdk/ontology/objects/GovernorDecision.ts",
+      "sha256": "ca46fc3d7ba52e9b3ce0751838cf564c1e3cb1e3be54fdcb9c871555bf95860f"
+    },
+    {
+      "path": "sdk/ontology/objects/OrchardBlock.ts",
+      "sha256": "dfc1c6f352f0b6ac79a2fcf91cdaf8a1cde28831366c638582ee21f74f0b1df4"
+    },
+    {
+      "path": "sdk/ontology/objects/OrchardRecord.ts",
+      "sha256": "e677d491ad4d16967277a1e8ab5bb0ef5b44178da01db69d7d59d5161d1f4301"
+    },
+    {
+      "path": "sdk/ontology/objects/PhaseGate.ts",
+      "sha256": "a13f13404c808fa812bfbd3a9479418d96a46a283dc59d943e96d435a0dd4197"
+    },
+    {
+      "path": "sdk/ontology/objects/SupplyProcurement.ts",
+      "sha256": "c4b930a9c2213d642441813c807d9050551b005b9a355611d4cdae6a1cb0d903"
+    },
+    {
+      "path": "sdk/ontology/queries.ts",
+      "sha256": "8e609bb71c20b858c77f0e9f90bb1319db8477b13f9f965f1a1e18524bf50881"
+    }
+  ]
+}
